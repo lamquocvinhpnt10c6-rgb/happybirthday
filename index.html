@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vy 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div class="music-control">
+        <button id="musicBtn" class="btn-music">🎵 Bật Nhạc Sinh Nhật</button>
+    </div>
+
+    <div id="welcomeScreen" class="overlay">
+        <div class="gift-box" id="openGiftBtn">
+            <div class="gift-lid"></div>
+            <div class="gift-body"></div>
+            <p class="tap-hint">Chạm vào hộp quà để mở bất ngờ 🎁</p>
+        </div>
+    </div>
+
+    <main id="mainContent" class="container hidden">
+        <header class="hero">
+            <span class="badge">✨ 28 • 11 • 2006 ✨</span>
+            <h1 class="title">Happy Birthday</h1>
+            <h2 class="name">Đặng Thúy Vy</h2>
+            <p class="subtitle">Chúc mừng sinh nhật tuổi 20 rực rỡ Vy nha!</p>
+        </header>
+
+        <section class="cake-section">
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer layer-bottom"></div>
+                <div class="layer layer-middle"></div>
+                <div class="layer layer-top"></div>
+                <div class="icing"></div>
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+            </div>
+            <button id="blowCandleBtn" class="btn-action">🌬️ Thổi nến & Ước nguyện</button>
+        </section>
+
+        <section class="gallery-section">
+            <h3 class="section-title">Khoảnh Khắc Đáng Nhớ</h3>
+            <div class="gallery">
+                <div class="photo-card">
+                    <img src="anhvy3.jpg" alt="">
+                    <p>Luôn rạng rỡ như ánh nắng</p>
+                </div>
+                <div class="photo-card">
+                    <img src="anhvy2.jpg" alt="">
+                    <p>Tuổi mới thật nhiều niềm vui</p>
+                </div>
+                <div class="photo-card">
+                    <img src="anhvy.jpg" alt="">
+                    <p>Mãi xinh đẹp và hạnh phúc</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wishes-section">
+            <div class="card-message">
+                <h3>Gửi Đặng Thúy Vy 💖</h3>
+                <p id="typingText"></p>
+                <div class="wish-tags">
+                    <span>🌸 Luôn Xinh Đẹp</span>
+                    <span>🎓 Học Tập Tốt</span>
+                    <span>🍀 Vạn Sự Bình An</span>
+                    <span>✨ Thành Công Rực Rỡ</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Dành tặng riêng cho Vy</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
